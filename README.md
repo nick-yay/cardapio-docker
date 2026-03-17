@@ -8,9 +8,9 @@ Orquestra o front-end, back-end e banco de dados do projeto Cardápio Digital.
 ## Como rodar
 
 1. Clone os três repositórios na mesma pasta:
-   - cardapio-backend
-   - cardapio-frontend
-   - cardapio-docker
+   - [cardapio-backend](https://github.com/nick-yay/cardapio-backend)
+   - [cardapio-frontend](https://github.com/nick-yay/cardapio-frontend)
+   - [cardapio-docker](https://github.com/nick-yay/cardapio-docker)
 
 2. Entre na pasta cardapio-docker e rode:
 ```
